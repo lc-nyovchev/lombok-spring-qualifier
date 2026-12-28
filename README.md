@@ -1,3 +1,5 @@
+![Made in the EU](docs/assets/made-in-the-eu.svg)
+
 # lombok-spring-qualifier
 Small project demonstrating that the constructor injection of `@Qualifier` beans is now possible with `lombok`
 
